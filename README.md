@@ -10,6 +10,9 @@ Proje; CPU, GPU, RAM ve depolama kaynaklarının verimli kullanılmasına odakla
 KORCORE, temel çalışma mimarisinde llama.cpp kullanmak yerine kendi çıkarım motorunu ve yürütme altyapısını geliştirmektedir.
 
 ---
+## TEST BİLGİLERİ
+Testler 
+RTX 3050 3/4 GB , 10 GB RAM , i5 12. nesil / 8 Çekirdek üzerinde yapılmıştır
 
 ## Temel Özellikler
 
